@@ -1,0 +1,149 @@
+/* ========== DARK MODE THEME (style-dark.css) ========== */
+
+/* ----- Window & base background ----- */
+window, .background, .view {
+    background: #1e1f22;
+    color: #e4e4e4;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* ----- HeaderBar ----- */
+headerbar {
+    background: #202226;
+    color: #e4e4e4;
+    border-bottom: 1px solid #333;
+}
+
+headerbar:backdrop {
+    background: #1c1d20;
+}
+
+headerbar button {
+    background: #245bc7;
+    color: white;
+    border-radius: 6px;
+    padding: 6px 10px;
+}
+
+headerbar button:hover {
+    background: #1b4598;
+}
+
+/* ----- Buttons ----- */
+button {
+    background: #2d6cdf;
+    color: white;
+    border-radius: 8px;
+    padding: 8px 12px;
+    border: none;
+    font-weight: 500;
+}
+
+button:hover {
+    background: #1f55b8;
+}
+
+button:backdrop {
+    background: #2d6cdf;
+}
+
+/* ----- Entries (Input fields) ----- */
+entry, entry > text, entry:focus {
+    background: #2b2d31;
+    color: #ffffff;
+    border-radius: 6px;
+    padding: 6px;
+    border: 1px solid #555;
+}
+
+entry:focus {
+    border-color: #2d6cdf;
+}
+
+/* ----- Frames ----- */
+frame > border {
+    border-radius: 10px;
+    border: 1px solid #3a3a3a;
+}
+
+frame {
+    background: #26272a;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+    border-radius: 10px;
+}
+
+/* ----- Timetable grid cells ----- */
+.grid-cell {
+    background: #2b2d31;
+    color: #ffffff;
+    border: 1px solid #3e3f42;
+    border-radius: 6px;
+    padding: 5px;
+}
+
+.grid-cell-free {
+    background: #4a2e2e;
+    border-color: #754040;
+}
+
+/* ----- Grid Headers ----- */
+.grid-header {
+    background: #2d6cdf;
+    color: white;
+    padding: 6px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* ----- Heading Labels ----- */
+.label-heading {
+    font-weight: bold;
+    color: #2d8cff;
+}
+
+/* ----- Notebook Tabs ----- */
+notebook {
+    background: #1e1f22;
+}
+
+notebook tab {
+    background: #2a2b2f;
+    color: #d1d1d1;
+    padding: 8px 12px;
+    border-radius: 6px 6px 0 0;
+}
+
+notebook tab:hover {
+    background: #383a40;
+}
+
+notebook tab:checked {
+    background: #2d6cdf;
+    color: white;
+}
+
+/* ----- TreeView (Lists) ----- */
+treeview {
+    background: #1f2124;
+    color: #f0f0f0;
+}
+
+treeview:selected, treeview selection {
+    background: #2d6cdf;
+    color: white;
+}
+
+/* ----- Scrollbars ----- */
+scrollbar {
+    background: #1c1d20;
+}
+
+scrollbar slider {
+    background: #3d3f44;
+    border-radius: 6px;
+}
+
+scrollbar slider:hover {
+    background: #4c4e54;
+}

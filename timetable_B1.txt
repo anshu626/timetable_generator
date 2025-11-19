@@ -1,0 +1,15 @@
+================ Timetable (B1) ================
+DAY/TIME| 08:00-08:55     | 08:55-09:50     | 10:10-11:05     | 11:05-12:00     | 12:00-12:55     | 12:55-01:50     | 02:10-03:05     | 03:05-04:00     | 04:00-04:55     | 04:55-05:50     
+
+MON     | S2              | S1              | T4              | S3              | Free            | Free            | Free            | Free            | Free            | Free            
+TUE     | S2              | S1              | T4              | S3              | Free            | Free            | Free            | Free            | Free            | Free            
+WED     | S2              | S1              | Free            | T4              | Free            | Free            | Free            | Free            | Free            | Free            
+THU     | S2              | S1              | Free            | T4              | Free            | Free            | Free            | Free            | Free            | Free            
+FRI     | Free            | Free            | Free            | Free            | Free            | Free            | Free            | Free            | Free            | Free            
+SAT     | Free            | Free            | Free            | Free            | Free            | Free            | Free            | Free            | Free            | Free            
+
+Summary:
+ S1 (OOPS) -> assigned: 4
+ S2 (DS) -> assigned: 4
+ S3 (CAREER) -> assigned: 2
+ T4 (LOGIC) -> assigned: 4
